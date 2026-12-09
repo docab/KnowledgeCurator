@@ -27,6 +27,18 @@ This is a minimal user interface for `STORMWikiRunner` which includes the follow
     ```
    The user interface will create a `DEMO_WORKING_DIR` directory in the current directory to store the outputs.
 
+## macOS app
+
+A macOS `.app` and `.dmg` can be built on macOS 13 or later by running:
+
+```bash
+bash packaging/build-macos.sh
+```
+
+The packaged application is written to `dist/KnowledgeCurator.app`, and the installer is written to `dist/KnowledgeCurator.dmg`.
+
+To produce a build through GitHub Actions, run the **Build macOS DMG** workflow. It uploads the `.dmg` as a workflow artifact.
+
 ## Customization
 
 You can customize the `STORMWikiRunner` powering the user interface according to [the guidelines](https://github.com/stanford-oval/storm?tab=readme-ov-file#customize-storm) in the main README file.
